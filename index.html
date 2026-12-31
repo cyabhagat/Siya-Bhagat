@@ -1,0 +1,1741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Siya Bhagat - wildlife and marine biology, photography, filmmaking, and scientific contributions."
+    />
+    <meta name="theme-color" content="#111713" />
+    <title>Siya Bhagat | Wildlife &amp; Marine Biologist</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #111713;
+        --surface: #19211b;
+        --text: #f0eee7;
+        --muted: #a7afa5;
+        --accent: #b7c58d;
+        --border: #2b352d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, sans-serif;
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      .site-header {
+        position: sticky;
+        z-index: 1;
+        top: 0;
+        border-bottom: 1px solid var(--border);
+        background: rgb(17 23 19 / 95%);
+        backdrop-filter: blur(8px);
+      }
+
+      nav,
+      main,
+      footer {
+        width: min(100% - 3rem, 1120px);
+        margin: 0 auto;
+      }
+
+      nav {
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      .logo {
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.25rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 0.9rem;
+        text-decoration: none;
+      }
+
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+
+      section {
+        padding: clamp(3.5rem, 8vw, 6rem) 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .hero {
+        min-height: 68vh;
+        display: flex;
+        align-items: center;
+      }
+
+      .hero > div {
+        width: 100%;
+      }
+
+      .eyebrow {
+        margin: 0 0 0.8rem;
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 1rem;
+        font-family: Georgia, serif;
+        font-weight: 400;
+        letter-spacing: -0.035em;
+        line-height: 1.08;
+      }
+
+      h1 {
+        max-width: 700px;
+        font-size: clamp(2.8rem, 7vw, 6rem);
+      }
+
+      h2 {
+        font-size: clamp(2rem, 4vw, 3.2rem);
+      }
+
+      h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1.1rem;
+      }
+
+      p {
+        margin: 0 0 1rem;
+      }
+
+      .intro,
+      .section-note,
+      .card p,
+      .contact-note {
+        color: var(--muted);
+      }
+
+      .intro {
+        max-width: 580px;
+        margin-bottom: 1.5rem;
+      }
+
+      .interests {
+        margin-bottom: 1.5rem;
+      }
+
+      .interests h2 {
+        margin-bottom: 0.7rem;
+        color: var(--accent);
+        font-family: system-ui, sans-serif;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .interest-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        max-width: 620px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .interest-list li {
+        padding: 0.3rem 0.65rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+
+      .button {
+        display: inline-block;
+        padding: 0.7rem 1rem;
+        border: 1px solid var(--accent);
+        border-radius: 3px;
+        color: var(--text);
+        font-size: 0.9rem;
+        text-decoration: none;
+      }
+
+      .button:hover {
+        background: var(--accent);
+        color: var(--bg);
+      }
+
+      .placeholder {
+        min-height: 200px;
+        display: grid;
+        place-items: center;
+        padding: 1rem;
+        border: 1px dashed #596452;
+        background:
+          linear-gradient(145deg, rgb(183 197 141 / 9%), transparent 58%),
+          var(--surface);
+        color: var(--muted);
+        font-size: 0.85rem;
+        text-align: center;
+      }
+
+      .about-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+        align-items: start;
+        gap: clamp(2rem, 5vw, 4rem);
+      }
+
+      .about-copy .section-note {
+        max-width: none;
+      }
+
+      .about-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 420px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        object-fit: cover;
+      }
+
+      .section-heading {
+        margin-bottom: 1.5rem;
+      }
+
+      .section-note {
+        max-width: 650px;
+      }
+
+      .education {
+        max-width: 760px;
+        margin-top: 2.5rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .education h3 {
+        margin-bottom: 1.25rem;
+        color: var(--accent);
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .education-list {
+        display: grid;
+        gap: 1.25rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .education-list li {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 1.25rem;
+      }
+
+      .education-list strong {
+        color: var(--text);
+        font-size: 0.85rem;
+      }
+
+      .education-list span {
+        color: var(--muted);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      .card {
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        background: var(--surface);
+      }
+
+      .card .placeholder {
+        border: 0;
+      }
+
+      .field-carousel {
+        position: relative;
+        background: #101612;
+      }
+
+      .carousel-open {
+        position: relative;
+        display: block;
+        width: 100%;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+        background: var(--surface);
+        color: var(--text);
+        cursor: zoom-in;
+      }
+
+      .carousel-open img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+      }
+
+      .carousel-open::after {
+        position: absolute;
+        z-index: 1;
+        inset: auto 0 0;
+        height: 5rem;
+        background: linear-gradient(transparent, var(--surface));
+        content: "";
+        pointer-events: none;
+      }
+
+      .carousel-open:hover img {
+        opacity: 0.88;
+      }
+
+      .carousel-number {
+        position: absolute;
+        z-index: 2;
+        top: 0.8rem;
+        left: 0.8rem;
+        padding: 0.3rem 0.55rem;
+        border-radius: 2px;
+        background: rgb(17 23 19 / 85%);
+        color: var(--text);
+        font-size: 0.75rem;
+        letter-spacing: 0.04em;
+      }
+
+      .carousel-controls {
+        position: absolute;
+        z-index: 3;
+        right: 0.8rem;
+        bottom: 0.8rem;
+        left: 0.8rem;
+        display: flex;
+        justify-content: space-between;
+        pointer-events: none;
+      }
+
+      .carousel-controls button,
+      .gallery-dialog button {
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        background: var(--surface);
+        color: var(--text);
+        cursor: pointer;
+        font: inherit;
+      }
+
+      .carousel-controls button {
+        min-width: 2.4rem;
+        min-height: 2.4rem;
+        border-radius: 50%;
+        background: rgb(17 23 19 / 82%);
+        font-size: 1.15rem;
+        pointer-events: auto;
+      }
+
+      .carousel-controls button:hover,
+      .gallery-dialog button:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .gallery-dialog {
+        width: min(940px, calc(100% - 2rem));
+        max-height: min(90vh, 900px);
+        padding: 1.25rem;
+        overflow-y: auto;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      .gallery-dialog::backdrop {
+        background: rgb(0 0 0 / 78%);
+        backdrop-filter: blur(4px);
+      }
+
+      .gallery-dialog-header,
+      .gallery-viewer-controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .gallery-dialog-header {
+        margin-bottom: 1rem;
+      }
+
+      .gallery-dialog-header h3 {
+        margin: 0;
+        font-family: Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 400;
+      }
+
+      .gallery-dialog button {
+        padding: 0.55rem 0.8rem;
+      }
+
+      .gallery-feature {
+        margin: 0;
+      }
+
+      .gallery-feature img {
+        display: block;
+        width: 100%;
+        max-height: 55vh;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: #080b09;
+      }
+
+      .gallery-feature figcaption {
+        padding: 0.5rem 0;
+        color: var(--muted);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      .gallery-thumbnails {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+        gap: 0.65rem;
+        margin-top: 1rem;
+      }
+
+      .gallery-thumbnails button {
+        padding: 0.3rem;
+        text-align: left;
+      }
+
+      .gallery-thumbnails button[aria-pressed="true"] {
+        border-color: var(--accent);
+      }
+
+      .gallery-thumbnails img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+      }
+
+      .gallery-thumbnails span {
+        display: block;
+        padding: 0.25rem 0.1rem 0;
+        color: var(--muted);
+        font-size: 0.7rem;
+      }
+
+      .card-body {
+        padding: 1rem;
+      }
+
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .video-placeholder {
+        aspect-ratio: 16 / 9;
+      }
+
+      .contact-details {
+        display: grid;
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .contact-info h3,
+      .contact-form h3 {
+        margin-bottom: 1rem;
+        color: var(--accent);
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .contact-methods {
+        display: grid;
+        gap: 0.75rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .contact-methods a {
+        color: var(--text);
+        text-decoration-color: var(--border);
+        text-underline-offset: 0.2em;
+      }
+
+      .contact-methods a:hover {
+        color: var(--accent);
+      }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+
+      .social-links a {
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--border);
+        border-radius: 50%;
+        color: var(--text);
+        transition: color 160ms ease, border-color 160ms ease;
+      }
+
+      .social-links a:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .social-links svg {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+      }
+
+      .contact-form {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .contact-form label {
+        display: grid;
+        gap: 0.4rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        background: var(--surface);
+        color: var(--text);
+        font: inherit;
+      }
+
+      .contact-form textarea {
+        min-height: 130px;
+        resize: vertical;
+      }
+
+      .contact-form input:focus,
+      .contact-form textarea:focus {
+        border-color: var(--accent);
+        outline: 1px solid var(--accent);
+      }
+
+      .contact-form button {
+        justify-self: start;
+        padding: 0.7rem 1rem;
+        border: 1px solid var(--accent);
+        border-radius: 3px;
+        background: transparent;
+        color: var(--text);
+        cursor: pointer;
+        font: inherit;
+      }
+
+      .contact-form button:hover {
+        background: var(--accent);
+        color: var(--bg);
+      }
+
+      .contributions {
+        display: grid;
+        gap: 2.5rem;
+        max-width: 900px;
+      }
+
+      .contribution-group h3 {
+        margin-bottom: 1.25rem;
+        color: var(--accent);
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .publication-list {
+        display: grid;
+        gap: 1.5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .publication-list li {
+        padding-left: 1.25rem;
+        border-left: 2px solid var(--border);
+        color: var(--muted);
+        line-height: 1.8;
+      }
+
+      .publication-list strong {
+        color: var(--text);
+      }
+
+      .publication-author-highlight {
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      .contact-details p {
+        margin: 0;
+      }
+
+      footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1.5rem 0;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      footer p {
+        margin: 0;
+      }
+
+      @media (max-width: 720px) {
+        nav,
+        main,
+        footer {
+          width: min(100% - 2rem, 1120px);
+        }
+
+        nav {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          gap: 0.5rem;
+          padding: 0.8rem 0;
+        }
+
+        .nav-links {
+          gap: 0.6rem 1rem;
+        }
+
+        .nav-links a {
+          font-size: 0.8rem;
+        }
+
+        .hero {
+          min-height: 0;
+        }
+
+        .about-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .about-image {
+          height: 360px;
+          min-height: 0;
+        }
+
+        .contact-details {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 480px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .education-list li {
+          grid-template-columns: 1fr;
+          gap: 0.25rem;
+        }
+
+        .gallery-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 0.6rem;
+        }
+
+        .gallery-grid .placeholder {
+          min-height: 150px;
+        }
+
+        footer {
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav aria-label="Main navigation">
+        <a class="logo" href="#home">Siya Bhagat</a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#field-experience">Field &amp; Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#wildlife">Wildlife &amp; Film</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="home-title">
+        <div>
+          <h1 id="home-title">Siya Bhagat</h1>
+          <p class="intro">Wildlife &amp; Marine Biologist | Wildlife Photographer and Filmmaker</p>
+          <div class="interests" aria-labelledby="interests-title">
+            <h2 id="interests-title">Interests</h2>
+            <ul class="interest-list">
+              <li>Behaviour ecology</li>
+              <li>Marine mammals</li>
+              <li>Sea birds</li>
+              <li>Cognitive science for marine mammals</li>
+              <li>Ecophysiology</li>
+            </ul>
+          </div>
+          <a class="button" href="#publications">View publications</a>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title">
+        <div class="about-layout">
+          <div class="about-copy">
+            <div class="section-heading">
+              <p class="eyebrow">About</p>
+              <h2 id="about-title">About me</h2>
+              <p class="section-note">
+                Observing animals in the wild and learning from their behavior has captivated me since a very young age, inspiring me to dedicate my life to understanding the natural world. That connection has taken me further, and sooner, than I ever imagined, from working on human–leopard conflict at 16, to studying cheetahs in Kenya at 20, to entering the world of marine biology in the Lakshadweep Islands after my undergraduate degree.
+              </p>
+              <p class="section-note">
+                Every chapter in the field reminds me how deeply rewarding it is to learn from wildlife. Combining my scientific training with a passion for visual documentation has given me a clear purpose: to share the beauty of nature with others and remind people that we exist because of the wild and the animals within it.
+              </p>
+            </div>
+          </div>
+          <img
+            class="about-image"
+            src="IMG-20220804-WA0046.jpg"
+            alt="Wildlife photograph by Siya Bhagat"
+            loading="lazy"
+          />
+        </div>
+        <div class="education" aria-labelledby="education-title">
+          <h3 id="education-title">Education</h3>
+          <ul class="education-list">
+            <li>
+              <strong>Master’s <span>(present)</span></strong>
+              <span>Wildlife Biology and Conservation, University of Alaska Fairbanks</span>
+            </li>
+            <li>
+              <strong>Bachelor’s</strong>
+              <span>Triple major in Chemistry, Environmental Science, and Zoology, Saint Joseph’s College, Bengaluru</span>
+            </li>
+            <li>
+              <strong>Senior Secondary</strong>
+              <span>National Institute of Open Schooling (NIOS)</span>
+            </li>
+            <li>
+              <strong>School</strong>
+              <span>Sri Sri Ravishankar Vidya Mandir (SSRVM)</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="field-experience" aria-labelledby="field-experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="field-experience-title">Field &amp; Research Experience</h2>
+          <p class="section-note">Fieldwork spanning reef ecosystems, conservation projects, wildlife monitoring, and science communication.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="field-carousel" aria-label="Fish spawning and coral reef field photo carousel">
+              <button
+                class="carousel-open"
+                id="open-fish-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open fish spawning photo gallery"
+              >
+                <img id="field-slide-image" src="IMG_9168.jpg" alt="Fish spawning gallery image 1" fetchpriority="high" />
+                <span class="carousel-number" id="field-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="field-slide-previous" type="button" aria-label="Previous photo">‹</button>
+                <button id="field-slide-next" type="button" aria-label="Next photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Fish Spawning Aggregations &amp; Coral Reef Soundscapes</h3>
+              <p>Lakshadweep Archipelago, India — Conducted 2–3 dives daily for underwater data collection, experimental setups, photography, and filming. Analyzed soundscapes and identified and classified reef fish vocalizations.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="field-carousel">
+              <button
+                class="carousel-open"
+                id="open-cheetah-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open Cheetah Project photo gallery"
+              >
+                <img id="cheetah-slide-image" src="DSC08110.jpg" alt="Cheetah project field image 1" />
+                <span class="carousel-number" id="cheetah-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="cheetah-slide-previous" type="button" aria-label="Previous Cheetah Project photo">‹</button>
+                <button id="cheetah-slide-next" type="button" aria-label="Next Cheetah Project photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Cheetah Project</h3>
+              <p>Ol Pejeta Conservancy, Kenya — Conducted cheetah census surveys and scientific behavioral documentation; contributed to research paper writing and submitted a case study to the conservancy board.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="field-carousel">
+              <button
+                class="carousel-open"
+                id="open-leopard-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open human–leopard conflict photo gallery"
+              >
+                <img
+                  id="leopard-slide-image"
+                  src="IMG_0011 (2).JPG"
+                  alt="Human–leopard conflict photo 1"
+                />
+                <span class="carousel-number" id="leopard-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="leopard-slide-previous" type="button" aria-label="Previous leopard-conflict photo">‹</button>
+                <button id="leopard-slide-next" type="button" aria-label="Next leopard-conflict photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Study of Human–Leopard Conflict</h3>
+              <p>Jhalana Leopard Reserve, Jaipur, India — Performed camera trapping, camera-trap image sorting and analysis, photo documentation, videography, time-budget analysis, and mammal censuses. Co-credited on a published scientific paper.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="placeholder" role="img" aria-label="Placeholder for project image">Related image</div>
+            <div class="card-body">
+              <h3>A Rocha India</h3>
+              <p>Bengaluru, India — Volunteered on human–elephant conflict mitigation systems.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="field-carousel">
+              <button
+                class="carousel-open"
+                id="open-zoo-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open Rajiv Gandhi Zoological Park photo gallery"
+              >
+                <img id="zoo-slide-image" src="LRM_EXPORT_85777907848005_20190602_155422437.jpeg" alt="Zoo monkey image 1" />
+                <span class="carousel-number" id="zoo-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="zoo-slide-previous" type="button" aria-label="Previous zoo photo">‹</button>
+                <button id="zoo-slide-next" type="button" aria-label="Next zoo photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Rajiv Gandhi Zoological Park</h3>
+              <p>Pune, India — Observed behavioral biology and group hierarchies, documented animals through short films and photography for zoo publications, assisted with feeding, and facilitated school visits.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="field-carousel">
+              <button
+                class="carousel-open"
+                id="open-elephant-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open elephant filming and observation photo gallery"
+              >
+                <img id="elephant-slide-image" src="20240626_101609.jpg" alt="Elephant observation image 1" />
+                <span class="carousel-number" id="elephant-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="elephant-slide-previous" type="button" aria-label="Previous elephant photo">‹</button>
+                <button id="elephant-slide-next" type="button" aria-label="Next elephant photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Elephant Filming &amp; Observation</h3>
+              <p>Sri Lanka — Field filming and behavioral documentation of elephants.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="field-carousel">
+              <button
+                class="carousel-open"
+                id="open-census-gallery"
+                type="button"
+                aria-haspopup="dialog"
+                aria-label="Open Wildlife Census Contributor photo gallery"
+              >
+                <img id="census-slide-image" src="20240613_183033.jpg" alt="Wildlife census photo 1" />
+                <span class="carousel-number" id="census-slide-number">1</span>
+              </button>
+              <div class="carousel-controls">
+                <button id="census-slide-previous" type="button" aria-label="Previous wildlife census photo">‹</button>
+                <button id="census-slide-next" type="button" aria-label="Next wildlife census photo">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Wildlife Census Contributor</h3>
+              <p>Forest Departments, India — Supported multiple state Forest Department wildlife census and monitoring efforts across Indian forests.</p>
+              <p>Click a photo to browse the numbered gallery.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="placeholder" role="img" aria-label="Placeholder for project image">Related image</div>
+            <div class="card-body">
+              <h3>Independent Naturalist</h3>
+              <p>Led independent wildlife guiding, species observation, and field interpretation across diverse landscapes.</p>
+            </div>
+          </article>
+        </div>
+        <dialog class="gallery-dialog" id="fish-gallery-dialog" aria-labelledby="fish-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="fish-gallery-title">Fish spawning photo gallery</h3>
+            <button id="close-fish-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="gallery-previous" type="button" aria-label="Previous gallery photo">Previous</button>
+            <button id="gallery-next" type="button" aria-label="Next gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="gallery-feature-image" src="IMG_9168.jpg" alt="Fish spawning gallery image 1" />
+            <figcaption id="gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Numbered gallery photos"></div>
+        </dialog>
+        <dialog class="gallery-dialog" id="cheetah-gallery-dialog" aria-labelledby="cheetah-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="cheetah-gallery-title">Cheetah Project gallery</h3>
+            <button id="close-cheetah-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="cheetah-gallery-previous" type="button" aria-label="Previous Cheetah Project gallery photo">Previous</button>
+            <button id="cheetah-gallery-next" type="button" aria-label="Next Cheetah Project gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="cheetah-gallery-feature-image" src="DSC08110.jpg" alt="Cheetah project field image 1" />
+            <figcaption id="cheetah-gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="cheetah-gallery-thumbnails" aria-label="Numbered Cheetah Project photos"></div>
+        </dialog>
+        <dialog class="gallery-dialog" id="leopard-gallery-dialog" aria-labelledby="leopard-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="leopard-gallery-title">Human–leopard conflict gallery</h3>
+            <button id="close-leopard-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="leopard-gallery-previous" type="button" aria-label="Previous leopard-conflict gallery photo">Previous</button>
+            <button id="leopard-gallery-next" type="button" aria-label="Next leopard-conflict gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="leopard-gallery-feature-image" src="IMG_0011 (2).JPG" alt="Human–leopard conflict photo 1" />
+            <figcaption id="leopard-gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="leopard-gallery-thumbnails" aria-label="Numbered human–leopard conflict photos"></div>
+        </dialog>
+        <dialog class="gallery-dialog" id="elephant-gallery-dialog" aria-labelledby="elephant-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="elephant-gallery-title">Elephant filming &amp; observation gallery</h3>
+            <button id="close-elephant-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="elephant-gallery-previous" type="button" aria-label="Previous elephant gallery photo">Previous</button>
+            <button id="elephant-gallery-next" type="button" aria-label="Next elephant gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="elephant-gallery-feature-image" src="20240626_101609.jpg" alt="Elephant observation image 1" />
+            <figcaption id="elephant-gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="elephant-gallery-thumbnails" aria-label="Numbered elephant observation photos"></div>
+        </dialog>
+        <dialog class="gallery-dialog" id="zoo-gallery-dialog" aria-labelledby="zoo-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="zoo-gallery-title">Rajiv Gandhi Zoological Park gallery</h3>
+            <button id="close-zoo-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="zoo-gallery-previous" type="button" aria-label="Previous zoo gallery photo">Previous</button>
+            <button id="zoo-gallery-next" type="button" aria-label="Next zoo gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="zoo-gallery-feature-image" src="LRM_EXPORT_85777907848005_20190602_155422437.jpeg" alt="Zoo monkey image 1" />
+            <figcaption id="zoo-gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="zoo-gallery-thumbnails" aria-label="Numbered zoo photos"></div>
+        </dialog>
+        <dialog class="gallery-dialog" id="census-gallery-dialog" aria-labelledby="census-gallery-title">
+          <div class="gallery-dialog-header">
+            <h3 id="census-gallery-title">Wildlife Census Contributor gallery</h3>
+            <button id="close-census-gallery" type="button">Close</button>
+          </div>
+          <div class="gallery-viewer-controls">
+            <button id="census-gallery-previous" type="button" aria-label="Previous wildlife census gallery photo">Previous</button>
+            <button id="census-gallery-next" type="button" aria-label="Next wildlife census gallery photo">Next</button>
+          </div>
+          <figure class="gallery-feature">
+            <img id="census-gallery-feature-image" src="20240613_183033.jpg" alt="Wildlife census photo 1" />
+            <figcaption id="census-gallery-feature-caption">1</figcaption>
+          </figure>
+          <div class="gallery-thumbnails" id="census-gallery-thumbnails" aria-label="Numbered wildlife census photos"></div>
+        </dialog>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <p class="eyebrow">Scientific work</p>
+          <h2 id="publications-title">Publications &amp; Scientific Contributions</h2>
+        </div>
+        <div class="contributions">
+          <div class="contribution-group">
+            <h3>Publications</h3>
+            <ul class="publication-list">
+              <li>
+                Thareja, H., Paul, A., Alcoverro, T., Karkarey, R., Pinto, W.,
+                Jaishankar, S., <span class="publication-author-highlight">Bhagat, S.</span>,
+                &amp; Arthur, R. (2025, under review).
+                <strong>Density dependence and territorial competitors can modulate
+                parrotfish social foraging and herbivory on coral reefs.</strong>
+                <em>bioRxiv.</em>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contribution-group">
+            <h3>Other Contributions</h3>
+            <ul class="publication-list">
+              <li>
+                <strong>Kumbhojkar, S., Yosef, R., Mehta, A., &amp; Rakholia, S. (2020).</strong>
+                A camera-trap home-range analysis of the Indian leopard
+                (<em>Panthera pardus fusca</em>) in Jaipur, India.
+                <em>Animals, 10</em>(9), 1600.
+                <br />Acknowledged for contributions to fieldwork and data analysis.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="wildlife" aria-labelledby="wildlife-title">
+        <div class="section-heading">
+          <p class="eyebrow">Stills &amp; motion</p>
+          <h2 id="wildlife-title">Wildlife Photography &amp; Filmmaking</h2>
+          <p class="section-note">Add wildlife images, film details, and video links here.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="placeholder" role="img" aria-label="Placeholder for wildlife photo">Photo</div>
+          <div class="placeholder" role="img" aria-label="Placeholder for wildlife photo">Photo</div>
+          <div class="placeholder" role="img" aria-label="Placeholder for wildlife photo">Photo</div>
+          <div class="placeholder video-placeholder">Video embed</div>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <div class="contact-details">
+          <div class="contact-info">
+            <h3>Contact details</h3>
+            <ul class="contact-methods">
+              <li><a href="mailto:siyabhagat993@gmail.com">siyabhagat993@gmail.com</a></li>
+              <li><a href="tel:+919689067141">+91 96890 67141 (WhatsApp)</a></li>
+              <li><a href="tel:+19079870436">+1 907 987 0436</a></li>
+            </ul>
+            <div class="social-links" aria-label="Social media">
+              <a href="https://www.facebook.com/siya.bhagat.798" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.1H7v3.2h2.8V21h3.7z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/cyabhagat_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/siya-bhagat-699791204/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3V9zm6.2 0h3.6v1.6h.1c.5-.9 1.7-2 3.5-2 3.8 0 4.5 2.5 4.5 5.7V21h-3.8v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9.5V9z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/channel/UCBVOM2kpzjRxhmUMtCzo5Cg/videos" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" action="mailto:siyabhagat993@gmail.com" method="post" enctype="text/plain">
+            <h3>Send a message</h3>
+            <label>
+              Your name
+              <input type="text" name="Name" autocomplete="name" required />
+            </label>
+            <label>
+              Your email
+              <input type="email" name="Email" autocomplete="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="Message" required></textarea>
+            </label>
+            <button type="submit">Email me</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Siya Bhagat</p>
+    </footer>
+    <script>
+      const fishPhotos = [
+        "IMG_9168.jpg",
+        "GOPR0217.JPG",
+        "IMG_0267.JPG",
+        "20240211_152110.jpg",
+        "20240224_143858.jpg",
+        "IMG-20231229-WA0037.jpg",
+        "IMG-20240108-WA0016.jpg",
+        "IMG-20240116-WA0071.jpg",
+        "IMG-20240120-WA0010.jpg",
+        "IMG-20240128-WA0001.jpg",
+        "IMG-20240128-WA0044.jpg",
+        "IMG-20240211-WA0041.jpg",
+        "IMG-20240211-WA0056.jpg",
+        "IMG-20240211-WA0168.jpg",
+        "IMG-20240211-WA0192.jpg"
+      ];
+      const cheetahPhotos = [
+        "DSC08110.jpg",
+        "IMG-20220810-WA0106.jpg",
+        "20220803_175426.jpg",
+        "IMG-20220803-WA0055.jpg",
+        "IMG-20220804-WA0046.jpg",
+        "IMG-20220804-WA0042.jpg",
+        "IMG-20220810-WA0047.jpg",
+        "IMG-20220810-WA0078.jpg",
+        "IMG-20220810-WA0085.jpg",
+        "20220802_132050.jpg"
+      ];
+      const leopardPhotos = [
+        "IMG_0011 (2).JPG",
+        "Leopard spotted inside a house.JPG",
+        "IMG_0033 (3).JPG",
+        "IMG-20181011-WA0000.jpg",
+        "IMG-20181010-WA0003.jpg",
+        "IMG_0014.JPG",
+        "IMG-20181006-WA0001.jpg"
+      ];
+      const elephantPhotos = [
+        "20240626_101609.jpg",
+        "20240626_093452.jpg",
+        "20240626_101338.jpg",
+        "20240626_101628.jpg",
+        "20240626_112402.jpg",
+        "20240626_174854.jpg",
+        "20240628_102214.jpg",
+        "DSC01600.JPG",
+        "DSC01632.JPG",
+        "DSC01818.JPG",
+        "DSC02025.JPG",
+        "DSC02099.JPG",
+        "DSC02637.JPG",
+        "DSC02995.JPG",
+        "DSC03073.JPG"
+      ];
+      const zooPhotos = [
+        "LRM_EXPORT_85777907848005_20190602_155422437.jpeg",
+        "IMG_20200508_223831_564.jpg",
+        "IMG_20190704_123432.jpg",
+        "IMG_20190704_125350.jpg"
+      ];
+      const censusPhotos = [
+        "20240613_183033.jpg",
+        "20240616_113917.jpg",
+        "IMG-20240603-WA0046.jpg",
+        "IMG-20240616-WA0061.jpg",
+        "IMG-20240616-WA0100.jpg",
+        "IMG-20241208-WA0104.jpg",
+        "IMG-20241209-WA0098.jpg",
+        "IMG-20241209-WA0102.jpg",
+        "IMG-20241210-WA0081.jpg"
+      ];
+      const slideImage = document.querySelector("#field-slide-image");
+      const slideNumber = document.querySelector("#field-slide-number");
+      const galleryDialog = document.querySelector("#fish-gallery-dialog");
+      const cheetahGalleryDialog = document.querySelector("#cheetah-gallery-dialog");
+      const leopardGalleryDialog = document.querySelector("#leopard-gallery-dialog");
+      const elephantGalleryDialog = document.querySelector("#elephant-gallery-dialog");
+      const zooGalleryDialog = document.querySelector("#zoo-gallery-dialog");
+      const censusGalleryDialog = document.querySelector("#census-gallery-dialog");
+      const cheetahSlideImage = document.querySelector("#cheetah-slide-image");
+      const cheetahSlideNumber = document.querySelector("#cheetah-slide-number");
+      const leopardSlideImage = document.querySelector("#leopard-slide-image");
+      const leopardSlideNumber = document.querySelector("#leopard-slide-number");
+      const elephantSlideImage = document.querySelector("#elephant-slide-image");
+      const elephantSlideNumber = document.querySelector("#elephant-slide-number");
+      const zooSlideImage = document.querySelector("#zoo-slide-image");
+      const zooSlideNumber = document.querySelector("#zoo-slide-number");
+      const censusSlideImage = document.querySelector("#census-slide-image");
+      const censusSlideNumber = document.querySelector("#census-slide-number");
+      const galleryImage = document.querySelector("#gallery-feature-image");
+      const galleryCaption = document.querySelector("#gallery-feature-caption");
+      const thumbnails = document.querySelector("#gallery-thumbnails");
+      const cheetahGalleryImage = document.querySelector("#cheetah-gallery-feature-image");
+      const cheetahGalleryCaption = document.querySelector("#cheetah-gallery-feature-caption");
+      const cheetahThumbnails = document.querySelector("#cheetah-gallery-thumbnails");
+      const leopardGalleryImage = document.querySelector("#leopard-gallery-feature-image");
+      const leopardGalleryCaption = document.querySelector("#leopard-gallery-feature-caption");
+      const leopardThumbnails = document.querySelector("#leopard-gallery-thumbnails");
+      const elephantGalleryImage = document.querySelector("#elephant-gallery-feature-image");
+      const elephantGalleryCaption = document.querySelector("#elephant-gallery-feature-caption");
+      const elephantThumbnails = document.querySelector("#elephant-gallery-thumbnails");
+      const zooGalleryImage = document.querySelector("#zoo-gallery-feature-image");
+      const zooGalleryCaption = document.querySelector("#zoo-gallery-feature-caption");
+      const zooThumbnails = document.querySelector("#zoo-gallery-thumbnails");
+      const censusGalleryImage = document.querySelector("#census-gallery-feature-image");
+      const censusGalleryCaption = document.querySelector("#census-gallery-feature-caption");
+      const censusThumbnails = document.querySelector("#census-gallery-thumbnails");
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let photoIndex = 0;
+      let cheetahPhotoIndex = 0;
+      let leopardPhotoIndex = 0;
+      let elephantPhotoIndex = 0;
+      let zooPhotoIndex = 0;
+      let censusPhotoIndex = 0;
+      let autoplayTimer;
+      let cheetahAutoplayTimer;
+      let leopardAutoplayTimer;
+      let elephantAutoplayTimer;
+      let zooAutoplayTimer;
+      let censusAutoplayTimer;
+
+      function photoLabel(index) {
+        return String(index + 1);
+      }
+
+      function renderPhoto() {
+        const src = fishPhotos[photoIndex];
+        const label = photoLabel(photoIndex);
+
+        slideImage.src = src;
+        slideImage.alt = `Fish spawning gallery image ${label}`;
+        slideNumber.textContent = label;
+        galleryImage.src = src;
+        galleryImage.alt = `Fish spawning gallery image ${label}`;
+        galleryCaption.textContent = label;
+
+        thumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === photoIndex));
+        });
+      }
+
+      function movePhoto(amount) {
+        photoIndex = (photoIndex + amount + fishPhotos.length) % fishPhotos.length;
+        renderPhoto();
+      }
+
+      function renderCheetahPhoto() {
+        const src = cheetahPhotos[cheetahPhotoIndex];
+        const label = photoLabel(cheetahPhotoIndex);
+
+        cheetahSlideImage.src = src;
+        cheetahSlideImage.alt = `Cheetah project field image ${label}`;
+        cheetahSlideNumber.textContent = label;
+        cheetahGalleryImage.src = src;
+        cheetahGalleryImage.alt = `Cheetah project field image ${label}`;
+        cheetahGalleryCaption.textContent = label;
+
+        cheetahThumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === cheetahPhotoIndex));
+        });
+      }
+
+      function moveCheetahPhoto(amount) {
+        cheetahPhotoIndex = (cheetahPhotoIndex + amount + cheetahPhotos.length) % cheetahPhotos.length;
+        renderCheetahPhoto();
+      }
+
+      function renderLeopardPhoto() {
+        const src = leopardPhotos[leopardPhotoIndex];
+        const label = photoLabel(leopardPhotoIndex);
+
+        leopardSlideImage.src = src;
+        leopardSlideImage.alt = `Human–leopard conflict photo ${label}`;
+        leopardSlideNumber.textContent = label;
+        leopardGalleryImage.src = src;
+        leopardGalleryImage.alt = `Human–leopard conflict photo ${label}`;
+        leopardGalleryCaption.textContent = label;
+
+        leopardThumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === leopardPhotoIndex));
+        });
+      }
+
+      function moveLeopardPhoto(amount) {
+        leopardPhotoIndex = (leopardPhotoIndex + amount + leopardPhotos.length) % leopardPhotos.length;
+        renderLeopardPhoto();
+      }
+
+      function renderElephantPhoto() {
+        const src = elephantPhotos[elephantPhotoIndex];
+        const label = photoLabel(elephantPhotoIndex);
+
+        elephantSlideImage.src = src;
+        elephantSlideImage.alt = `Elephant observation image ${label}`;
+        elephantSlideNumber.textContent = label;
+        elephantGalleryImage.src = src;
+        elephantGalleryImage.alt = `Elephant observation image ${label}`;
+        elephantGalleryCaption.textContent = label;
+
+        elephantThumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === elephantPhotoIndex));
+        });
+      }
+
+      function moveElephantPhoto(amount) {
+        elephantPhotoIndex = (elephantPhotoIndex + amount + elephantPhotos.length) % elephantPhotos.length;
+        renderElephantPhoto();
+      }
+
+      function renderZooPhoto() {
+        const src = zooPhotos[zooPhotoIndex];
+        const label = photoLabel(zooPhotoIndex);
+
+        zooSlideImage.src = src;
+        zooSlideImage.alt = `Zoo photo ${label}`;
+        zooSlideNumber.textContent = label;
+        zooGalleryImage.src = src;
+        zooGalleryImage.alt = `Zoo photo ${label}`;
+        zooGalleryCaption.textContent = label;
+
+        zooThumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === zooPhotoIndex));
+        });
+      }
+
+      function moveZooPhoto(amount) {
+        zooPhotoIndex = (zooPhotoIndex + amount + zooPhotos.length) % zooPhotos.length;
+        renderZooPhoto();
+      }
+
+      function renderCensusPhoto() {
+        const src = censusPhotos[censusPhotoIndex];
+        const label = photoLabel(censusPhotoIndex);
+
+        censusSlideImage.src = src;
+        censusSlideImage.alt = `Wildlife census photo ${label}`;
+        censusSlideNumber.textContent = label;
+        censusGalleryImage.src = src;
+        censusGalleryImage.alt = `Wildlife census photo ${label}`;
+        censusGalleryCaption.textContent = label;
+
+        censusThumbnails.querySelectorAll("button").forEach((button, index) => {
+          button.setAttribute("aria-pressed", String(index === censusPhotoIndex));
+        });
+      }
+
+      function moveCensusPhoto(amount) {
+        censusPhotoIndex = (censusPhotoIndex + amount + censusPhotos.length) % censusPhotos.length;
+        renderCensusPhoto();
+      }
+
+      function stopAutoplay() {
+        window.clearInterval(autoplayTimer);
+        window.clearInterval(cheetahAutoplayTimer);
+        window.clearInterval(leopardAutoplayTimer);
+        window.clearInterval(elephantAutoplayTimer);
+        window.clearInterval(zooAutoplayTimer);
+        window.clearInterval(censusAutoplayTimer);
+        autoplayTimer = undefined;
+        cheetahAutoplayTimer = undefined;
+        leopardAutoplayTimer = undefined;
+        elephantAutoplayTimer = undefined;
+        zooAutoplayTimer = undefined;
+        censusAutoplayTimer = undefined;
+      }
+
+      function startAutoplay() {
+        stopAutoplay();
+        if (reduceMotion.matches || document.hidden || galleryDialog.open || cheetahGalleryDialog.open || leopardGalleryDialog.open || elephantGalleryDialog.open || zooGalleryDialog.open || censusGalleryDialog.open) return;
+        autoplayTimer = window.setInterval(() => movePhoto(1), 4500);
+        cheetahAutoplayTimer = window.setInterval(() => moveCheetahPhoto(1), 4500);
+        leopardAutoplayTimer = window.setInterval(() => moveLeopardPhoto(1), 4500);
+        elephantAutoplayTimer = window.setInterval(() => moveElephantPhoto(1), 4500);
+        zooAutoplayTimer = window.setInterval(() => moveZooPhoto(1), 4500);
+        censusAutoplayTimer = window.setInterval(() => moveCensusPhoto(1), 4500);
+      }
+
+      fishPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show gallery image ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        thumbnails.append(button);
+      });
+
+      cheetahPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show Cheetah Project image ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        cheetahThumbnails.append(button);
+      });
+
+      leopardPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show human–leopard conflict photo ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        leopardThumbnails.append(button);
+      });
+
+      elephantPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show elephant observation photo ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        elephantThumbnails.append(button);
+      });
+
+      zooPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show zoo photo ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        zooThumbnails.append(button);
+      });
+
+      censusPhotos.forEach((src, index) => {
+        const button = document.createElement("button");
+        const image = document.createElement("img");
+        const label = document.createElement("span");
+
+        button.type = "button";
+        button.setAttribute("aria-label", `Show wildlife census photo ${photoLabel(index)}`);
+        button.setAttribute("aria-pressed", "false");
+        button.dataset.photoIndex = index;
+        image.src = src;
+        image.alt = "";
+        image.loading = "lazy";
+        label.textContent = photoLabel(index);
+        button.append(image, label);
+        censusThumbnails.append(button);
+      });
+
+      document.querySelector("#field-slide-previous").addEventListener("click", () => movePhoto(-1));
+      document.querySelector("#field-slide-next").addEventListener("click", () => movePhoto(1));
+      document.querySelector("#gallery-previous").addEventListener("click", () => movePhoto(-1));
+      document.querySelector("#gallery-next").addEventListener("click", () => movePhoto(1));
+      document.querySelector("#cheetah-slide-previous").addEventListener("click", () => moveCheetahPhoto(-1));
+      document.querySelector("#cheetah-slide-next").addEventListener("click", () => moveCheetahPhoto(1));
+      document.querySelector("#cheetah-gallery-previous").addEventListener("click", () => moveCheetahPhoto(-1));
+      document.querySelector("#cheetah-gallery-next").addEventListener("click", () => moveCheetahPhoto(1));
+      document.querySelector("#leopard-slide-previous").addEventListener("click", () => moveLeopardPhoto(-1));
+      document.querySelector("#leopard-slide-next").addEventListener("click", () => moveLeopardPhoto(1));
+      document.querySelector("#leopard-gallery-previous").addEventListener("click", () => moveLeopardPhoto(-1));
+      document.querySelector("#leopard-gallery-next").addEventListener("click", () => moveLeopardPhoto(1));
+      document.querySelector("#elephant-slide-previous").addEventListener("click", () => moveElephantPhoto(-1));
+      document.querySelector("#elephant-slide-next").addEventListener("click", () => moveElephantPhoto(1));
+      document.querySelector("#elephant-gallery-previous").addEventListener("click", () => moveElephantPhoto(-1));
+      document.querySelector("#elephant-gallery-next").addEventListener("click", () => moveElephantPhoto(1));
+      document.querySelector("#zoo-slide-previous").addEventListener("click", () => moveZooPhoto(-1));
+      document.querySelector("#zoo-slide-next").addEventListener("click", () => moveZooPhoto(1));
+      document.querySelector("#zoo-gallery-previous").addEventListener("click", () => moveZooPhoto(-1));
+      document.querySelector("#zoo-gallery-next").addEventListener("click", () => moveZooPhoto(1));
+      document.querySelector("#census-slide-previous").addEventListener("click", () => moveCensusPhoto(-1));
+      document.querySelector("#census-slide-next").addEventListener("click", () => moveCensusPhoto(1));
+      document.querySelector("#census-gallery-previous").addEventListener("click", () => moveCensusPhoto(-1));
+      document.querySelector("#census-gallery-next").addEventListener("click", () => moveCensusPhoto(1));
+
+      document.querySelector("#open-fish-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        galleryDialog.showModal();
+      });
+
+      document.querySelector("#close-fish-gallery").addEventListener("click", () => galleryDialog.close());
+      galleryDialog.addEventListener("close", startAutoplay);
+      document.querySelector("#open-cheetah-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        cheetahGalleryDialog.showModal();
+      });
+      document.querySelector("#close-cheetah-gallery").addEventListener("click", () => cheetahGalleryDialog.close());
+      cheetahGalleryDialog.addEventListener("close", startAutoplay);
+      document.querySelector("#open-leopard-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        leopardGalleryDialog.showModal();
+      });
+      document.querySelector("#close-leopard-gallery").addEventListener("click", () => leopardGalleryDialog.close());
+      leopardGalleryDialog.addEventListener("close", startAutoplay);
+      document.querySelector("#open-elephant-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        elephantGalleryDialog.showModal();
+      });
+      document.querySelector("#close-elephant-gallery").addEventListener("click", () => elephantGalleryDialog.close());
+      elephantGalleryDialog.addEventListener("close", startAutoplay);
+      document.querySelector("#open-zoo-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        zooGalleryDialog.showModal();
+      });
+      document.querySelector("#close-zoo-gallery").addEventListener("click", () => zooGalleryDialog.close());
+      zooGalleryDialog.addEventListener("close", startAutoplay);
+      document.querySelector("#open-census-gallery").addEventListener("click", () => {
+        stopAutoplay();
+        censusGalleryDialog.showModal();
+      });
+      document.querySelector("#close-census-gallery").addEventListener("click", () => censusGalleryDialog.close());
+      censusGalleryDialog.addEventListener("close", startAutoplay);
+      thumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        photoIndex = Number(button.dataset.photoIndex);
+        renderPhoto();
+      });
+      cheetahThumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        cheetahPhotoIndex = Number(button.dataset.photoIndex);
+        renderCheetahPhoto();
+      });
+      leopardThumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        leopardPhotoIndex = Number(button.dataset.photoIndex);
+        renderLeopardPhoto();
+      });
+      elephantThumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        elephantPhotoIndex = Number(button.dataset.photoIndex);
+        renderElephantPhoto();
+      });
+      zooThumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        zooPhotoIndex = Number(button.dataset.photoIndex);
+        renderZooPhoto();
+      });
+      censusThumbnails.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-photo-index]");
+        if (!button) return;
+        censusPhotoIndex = Number(button.dataset.photoIndex);
+        renderCensusPhoto();
+      });
+
+      galleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          movePhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          movePhoto(1);
+        }
+      });
+
+      cheetahGalleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveCheetahPhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveCheetahPhoto(1);
+        }
+      });
+      leopardGalleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveLeopardPhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveLeopardPhoto(1);
+        }
+      });
+      elephantGalleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveElephantPhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveElephantPhoto(1);
+        }
+      });
+      zooGalleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveZooPhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveZooPhoto(1);
+        }
+      });
+      censusGalleryDialog.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveCensusPhoto(-1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveCensusPhoto(1);
+        }
+      });
+      document.querySelectorAll(".field-carousel").forEach((carousel) => {
+        carousel.addEventListener("mouseenter", stopAutoplay);
+        carousel.addEventListener("mouseleave", startAutoplay);
+        carousel.addEventListener("focusin", stopAutoplay);
+        carousel.addEventListener("focusout", (event) => {
+          if (!carousel.contains(event.relatedTarget)) startAutoplay();
+        });
+      });
+      document.addEventListener("visibilitychange", startAutoplay);
+      reduceMotion.addEventListener("change", startAutoplay);
+
+      renderPhoto();
+      renderCheetahPhoto();
+      renderLeopardPhoto();
+      renderElephantPhoto();
+      renderZooPhoto();
+      renderCensusPhoto();
+      startAutoplay();
+    </script>
+  </body>
+</html>
